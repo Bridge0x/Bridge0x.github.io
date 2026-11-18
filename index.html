@@ -191,6 +191,10 @@ a.row:hover{background:var(--bg2)}
 .tag{font-size:.74rem;font-weight:600;border-radius:6px;padding:3px 8px;white-space:nowrap;border:1px solid var(--line);color:var(--muted)}
 .tag.by{color:var(--accent2);border-color:color-mix(in srgb,var(--accent2) 45%,var(--line))}
 .tag.int{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.row .outlets{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.row .outlets a{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--muted);transition:color .15s,border-color .15s}
+.row .outlets a::after{content:" ↗"}
+.row .outlets a:hover{color:var(--fg);border-color:var(--accent)}
 @media (max-width:640px){.row{grid-template-columns:1fr;gap:6px}.row .tag{justify-self:start}}
 
 /* timeline */
@@ -481,9 +485,7 @@ blockquote.q cite{display:block;margin-top:8px;font-family:Inter,sans-serif;font
       <div class="list reveal">
         <a class="row" href="https://aibc.world/news/prediction-markets-brigato-blockchain-unlocks-idle-capital/"><span class="src"><b>AIBC</b>2026</span><h3>Prediction markets, Brigato: blockchain unlocks idle capital</h3><span class="tag int">Interview</span></a>
         <a class="row" href="https://sigma.world/news/blockchain-igaming-security-innovation/"><span class="src"><b>SiGMA World</b>Magazine</span><h3>From gaming to innovation: why the iGaming industry must embrace blockchain</h3><span class="tag int">Interview</span></a>
-        <a class="row" href="https://igamingbusiness.com/prediction-markets/gibraltar-hosts-first-european-summit-on-prediction-markets/"><span class="src"><b>iGaming Business</b>Nov 2026</span><h3>Gibraltar stakes its claim as Europe’s home for prediction markets</h3><span class="tag int">Quoted</span></a>
-        <a class="row" href="https://www.agipronews.it/sigma-world-2026-roma-broggi-vicepres-logico-mercati-di-previsione-senza-regole-opportune-distruttivi-per-il-gioco-online-italiano"><span class="src"><b>Agipronews</b>Nov 2026</span><h3>SiGMA World 2026 Roma: il confronto sulla regolamentazione dei mercati di previsione</h3><span class="tag int">Quoted</span></a>
-        <a class="row" href="https://www.agimeg.it/prediction-market-sigma-world-roma-regolamentazione/"><span class="src"><b>AGIMEG</b>Nov 2026</span><h3>Prediction market: il confronto a SiGMA World Roma</h3><span class="tag">Featured</span></a>
+        <div class="row"><span class="src"><b>SiGMA World Roma</b>Nov 2026 · 3 outlets</span><div><h3>Prediction markets panel — press coverage</h3><div class="outlets"><a href="https://igamingbusiness.com/prediction-markets/gibraltar-hosts-first-european-summit-on-prediction-markets/">iGaming Business</a><a href="https://www.agipronews.it/sigma-world-2026-roma-broggi-vicepres-logico-mercati-di-previsione-senza-regole-opportune-distruttivi-per-il-gioco-online-italiano">Agipronews</a><a href="https://www.agimeg.it/prediction-market-sigma-world-roma-regolamentazione/">AGIMEG</a></div></div><span class="tag int">Quoted</span></div>
         <a class="row" href="https://ntplusdiritto.ilsole24ore.com/art/tech-innovation-toknox-lancia-app-proprietaria-web-summit-2024-AGAwlP4"><span class="src"><b>Il Sole 24 Ore</b>Nov 2024 · NT+ Diritto</span><h3>Tech innovation: TokNox launches its own app at Web Summit 2024</h3><span class="tag int">Quoted</span></a>
         <a class="row" href="https://blockchainitalia.io/blockchain-italia-at-ces-2024-introducing-toknox-the-tokenization-platform/"><span class="src"><b>Blockchain Italia</b>Jan 2024</span><h3>Blockchain Italia at CES 2024: introducing TokNox, the tokenization platform</h3><span class="tag">Featured</span></a>
         <a class="row" href="https://www.thehubofbrands.com/blockchain-revolucion-en-el-marketing-y-valor-anadido-potencial-de-la-distribucion-de-tokens/"><span class="src"><b>The Hub of Brands</b>Nov 2023 · ES</span><h3>Blockchain y marketing: la revolución de los tokens</h3><span class="tag by">By me</span></a>
